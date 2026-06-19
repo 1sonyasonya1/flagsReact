@@ -1,0 +1,30 @@
+.card {
+    text-decoration: none;
+    color: inherit;
+    width: 100%;
+    min-height: 336px;
+    border-radius: var(--radius);
+    background-color: var(--default);
+    box-shadow: var(--shadow);
+}
+
+.card img {
+    width: 100%;
+    display: block;
+    height: 160px;
+    object-fit: cover;
+    border-top-left-radius: var(--radius);
+    border-top-right-radius: var(--radius);
+
+}
+
+.card__content {
+    display: flex;
+    flex-direction: column;
+    padding: 22px 24px;
+    gap: 8px;
+}
+
+.card__label {
+    font-weight: var(--font-weight-semibold);
+}

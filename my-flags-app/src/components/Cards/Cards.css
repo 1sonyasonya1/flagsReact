@@ -1,0 +1,26 @@
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-1000) var(--spacing-600);
+    gap: var(--spacing-900);
+    box-sizing: border-box;
+}
+
+@media (max-width: 1024px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0 var(--spacing-400) var(--spacing-600);
+        gap: var(--spacing-600);
+    }
+}
+
+@media (max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+        padding: 0 var(--spacing-300) var(--spacing-400);
+        gap: var(--spacing-500);
+    }
+}
