@@ -1,0 +1,24 @@
+:root {
+  --default: var(--white);
+  --text: var(--grey950);
+  --text-muted: var(--grey400);
+  --hover: var(--grey50);
+  --pressing: var(--grey250);
+  --border: var(--grey300);
+  --selected: var(--grey50);
+  --page-bg: var(--grey50);
+  --radius: 5px;
+  --font: var(--font-size-14);
+  --shadow: 0px 2px 9px 0px rgba(0, 0, 0, 0.0532);
+}
+
+[data-theme='dark'] {
+  --default: var(--blue900);
+  --text: var(--white);
+  --text-muted: var(--white);
+  --hover: var(--blue950);
+  --pressing: var(--grey400);
+  --border: var(--grey400);
+  --selected: var(--blue950);
+  --page-bg: var(--blue950);
+}

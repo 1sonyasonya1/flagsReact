@@ -1,0 +1,29 @@
+
+.search-block {
+    display: flex;
+    align-items: center;
+    background-color: var(--default);
+    width: 100%;
+    max-width: 480px;
+    min-height: var(--spacing-700);
+    border-radius: var(--radius);
+    color: var(--text);
+    padding: 0 var(--spacing-400);
+    gap: var(--spacing-300);
+    box-shadow: var(--shadow);
+}
+
+.search-block svg {
+    color: var(--text-muted);
+}
+
+.input {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-muted);
+    flex: 1;
+    min-width: 0;
+}
+
+::placeholder { color: var(--text-muted); }

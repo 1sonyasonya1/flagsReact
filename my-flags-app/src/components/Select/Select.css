@@ -1,0 +1,103 @@
+.select {
+    position: relative;
+    width: 200px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .select {
+        width: 100%;
+    }
+}
+
+.select__default {
+    display: flex;
+    width: 100%;
+    min-height: 56px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--default);
+    border-radius: var(--radius);
+    padding: 11px 18px;
+    border: 1.3px solid var(--default);
+    font-size: var(--font);
+    color: var(--text);
+    transition: border 0.2s ease;
+    box-shadow: var(--shadow);
+}
+
+.select_text {
+    width: 100%;
+    gap: 8px;
+}
+
+
+.select__default>svg {
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.select__default.open>svg {
+    transform: rotate(180deg);
+}
+
+.select__options {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    background-color: var(--default);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-bottom-right-radius: var(--radius);
+    border-bottom-left-radius: var(--radius);
+    padding-top: 8px;
+}
+
+.select__options.open {
+    display: block;
+    box-shadow: var(--shadow);
+}
+
+.select__options li {
+    width: 100%;
+    font-size: var(--font);
+    color: var(--text);
+    padding: 11px 24px;
+}
+
+.select__options li:hover {
+    background-color: var(--hover);
+}
+
+.select__options li:last-child:hover {
+    border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.select__options li:active {
+    background-color: var(--pressing);
+}
+
+.select__options li:last-child:active {
+    border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.select__default:active {
+    border: 1.3px solid var(--border);
+}
+
+.select__options li.active {
+    background-color: var(--selected);
+}
+
+.select__options li.active:last-child {
+    border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.select__default.open {
+    border-radius: var(--radius) var(--radius) 0 0;
+    border: 1.3px solid var(--border);
+}
